@@ -10,4 +10,4 @@ If you already have a CyrCraft LED Cyr wheel, you won't need to buy a CyrLED dev
 Additional hardware to be incorporated may include an Xbee wireless module, an accelerometer/gyro, an SD card reader, a bluetooth LE module, or various switches.  At this point, there is no documentation on how to include these, but I hope to see it come together over the next few months.
 
 ### Libraries:
-There are a ton of LED libraries that will work with this hardware.  One of the simplest to get going with is the Adafruit Neopixel Library
+There are a ton of LED libraries that will work with this hardware.  But I really like the [FastLED](https://github.com/FastLED/FastLED/wiki/Overview) library by [Daniel Garcia](https://github.com/focalintent)
